@@ -1,0 +1,3 @@
+[console_scripts]
+draw_pentagram = draw_star_pkg.draw_pentagram:main
+
